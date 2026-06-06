@@ -1,0 +1,9 @@
+# QuantumIntro — Python dependencies
+# Parts 1-2 need only: qiskit, qiskit-aer, matplotlib, pylatexenc
+# Part 3 (live QPU) additionally needs: qiskit-ibm-runtime
+
+qiskit>=2.0
+qiskit-aer>=0.15
+qiskit-ibm-runtime>=0.30
+matplotlib>=3.8
+pylatexenc>=2.10
